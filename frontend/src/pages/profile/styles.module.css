@@ -201,4 +201,5 @@
   resize: none;
   transform: matrix(1, 0, 0, 1, 0, 0);
   text-shadow: none;
+  row-gap: calc(2px);
 }
