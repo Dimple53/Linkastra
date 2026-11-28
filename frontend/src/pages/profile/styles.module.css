@@ -203,4 +203,5 @@
   text-shadow: none;
   row-gap: calc(2px);
   writing-mode: horizontal-tb;
+  ruby-align: text;
 }
