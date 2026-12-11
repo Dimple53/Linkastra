@@ -205,4 +205,5 @@
   writing-mode: horizontal-tb;
   ruby-align: text;
   user-select: none;
+  overflow-y: auto;
 }
